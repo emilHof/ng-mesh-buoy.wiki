@@ -1,3 +1,2 @@
-Welcome to the ng-mesh-buoy wiki!
-
-## get started quick
+Get started setting up your own buoy communication and DAQ interfaces:
+[Initial Setup](https://github.com/emilHof/ng-mesh-buoy/wiki/InitialSetup)

@@ -2,7 +2,7 @@
 
 1. [Initial Setup](https://github.com/emilHof/ng-mesh-buoy/wiki#initial-setup)
 2. [Configuring the Config](https://github.com/emilHof/ng-mesh-buoy/wiki#configuring-the-config)
-3. [Setup the Interfaces](https://github.com/emilHof/ng-mesh-buoy/wiki#setup-the-interfaces)
+3. [Setup the Interfaces](https://github.com/emilHof/ng-mesh-buoy/wiki#set-up-the-interfaces)
 
 
 ## Initial Setup

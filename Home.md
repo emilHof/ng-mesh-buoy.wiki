@@ -50,10 +50,14 @@ Next import the interfaces you want to work with. This package has multiple inte
 2. GPSInterface
 3. DBInterface
 
-To import any of these interfaces write `from interfaces.your_interface import YourInterface` below your config import.
+To import any of these interfaces, below your config import write:  
+
+`from interfaces.your_interface import YourInterface`  
 
 Ex: `from interfaces.radio import RadioInterface`
 
-Once you have imported all your desired interface you can initialize an interface object by typing `your_interface_obj = YourInterface()`.
+Once you have imported all your desired interface you can initialize an interface object by typing:  
+
+`your_interface_obj = YourInterface()`
 
 Ex: `xbee = RadioInterface()`

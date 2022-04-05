@@ -25,7 +25,11 @@ For example, checking out the **section3-comms-dev** branch would look like this
 
 To configure the config import `config.config` in your `main.py` as such:
 
-`import config.config as config`  
+`import config.config as config` 
+
+<p align="center">
+  <img width="200" src="http://material-bread.org/logo-shadow.svg" alt="Material Bread logo">
+</p> 
 
 Once you have done so, specify the serial port and transmission rate of your radio and other sensors. To do this create a dictionary in the following form and initialize it with your specific parameters:    
 

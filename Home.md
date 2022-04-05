@@ -9,7 +9,9 @@
 
 Clone the repository or any branch of the repository by typing:
 
-<center>`git clone https://github.com/emilHof/ng-mesh-buoy.git`</center>
+<p align="justify">
+  `git clone https://github.com/emilHof/ng-mesh-buoy.git`
+</p>
 
 to check out the main branch or,
 

@@ -9,9 +9,9 @@
 
 Clone the repository or any branch of the repository by typing:
 
-<p align="center">
-  `git clone https://github.com/emilHof/ng-mesh-buoy.git`
-</p> 
+`<p align="center">
+  git clone https://github.com/emilHof/ng-mesh-buoy.git
+</p>`
 
 `git clone https://github.com/emilHof/ng-mesh-buoy.git`
 

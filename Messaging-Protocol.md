@@ -1,5 +1,4 @@
 ## Formatting
 
-____
 ## Commands
  

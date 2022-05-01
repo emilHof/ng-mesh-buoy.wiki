@@ -1,6 +1,6 @@
 ```mermaid
-  graph TD;
-      A-->B;
-      B-->C;
-      C-->D; 
+graph LR;
+    A-->B;
+    B-->C;
+    C-->D;
 ```
